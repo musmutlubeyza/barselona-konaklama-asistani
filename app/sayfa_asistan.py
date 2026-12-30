@@ -314,17 +314,18 @@ extra = a.over_budget(prefs, recs, liked, margin=flex / 100, n=2, hidden_ids=ss.
 shortlist = a.L[a.L["listing_id"].isin(ss.fb_like)]
 
 # --- Kart destesi ----------------------------------------------------------------------
+KART_YUKSEKLIGI = 640   # harita, yanındaki kartla aynı boyda dursun
 if view == "Kart destesi":
     row = recs.iloc[0]
     lid = int(row["listing_id"])
     n_seen = len(ss.fb_like) + len(ss.fb_hide)
+    st.markdown(f'<span class="kucuk">Değerlendirdiğin: {n_seen} · beğendiğin: {len(ss.fb_like)}</span>',
+                unsafe_allow_html=True)
     left, right = st.columns([5, 6], gap="large")
     with left:
-        make_map(recs.head(1), prefs["yakin_olsun"], height=460, shortlist=shortlist)
+        make_map(recs.head(1), prefs["yakin_olsun"], height=KART_YUKSEKLIGI, shortlist=shortlist)
         st.caption("Pembe: şu anki ilan · gri: istediğin yerler · turkuaz: beğendiklerin")
     with right:
-        st.markdown(f'<span class="kucuk">Değerlendirdiğin: {n_seen} · beğendiğin: {len(ss.fb_like)}</span>',
-                    unsafe_allow_html=True)
         with st.container(border=True):
             ck = card_body(row, None, auto=True, n_aspects=4)
             c1, c2, c3 = st.columns(3)
