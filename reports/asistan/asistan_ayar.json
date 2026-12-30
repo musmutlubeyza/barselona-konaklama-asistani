@@ -1,0 +1,6 @@
+{
+ "kisa_liste": null,
+ "lambda_tohum": 0.15,
+ "kaynak": "notebook'un 7.3 bölümü, geliştirme seti λ taraması",
+ "kural": "yüzdelik en fazla 0,02 düşüş, uzaklık en fazla +0,2 km, kısıt uyumu korunur"
+}

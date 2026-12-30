@@ -1,0 +1,15 @@
+{
+ "kaynak": {
+  "temizlik": "alt_skor",
+  "konum": "nlp",
+  "ev_sahibi": "alt_skor",
+  "gurultu": "nlp",
+  "fiyat_performans": "nlp",
+  "guvenlik": "nlp",
+  "sosyallik": "nlp",
+  "konfor_bakim": "nlp",
+  "erisim": "nlp",
+  "dogruluk": "alt_skor"
+ },
+ "uyum_min": 0.3
+}

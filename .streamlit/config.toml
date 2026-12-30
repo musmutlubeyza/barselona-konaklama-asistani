@@ -1,0 +1,26 @@
+# Airbnb renkleri: Rausch (#FF385C) vurgu, Babu (#00A699) ikincil, Hof (#222222) metin
+[theme]
+base = "light"
+primaryColor = "#FF385C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F7F7"
+textColor = "#222222"
+linkColor = "#E31C5F"
+borderColor = "#DDDDDD"
+showWidgetBorder = true
+font = "sans-serif"
+headingFontWeights = 600
+baseRadius = "0.75rem"
+buttonRadius = "full"
+redColor = "#C13515"
+greenColor = "#008489"
+blueColor = "#00A699"
+orangeColor = "#FC642D"
+chartCategoricalColors = ["#FF385C", "#00A699", "#FC642D", "#484848", "#767676"]
+
+[theme.sidebar]
+backgroundColor = "#F7F7F7"
+secondaryBackgroundColor = "#FFFFFF"
+
+[client]
+toolbarMode = "viewer"
